@@ -56,3 +56,6 @@
 .about-future h2{margin:14px 0 30px;font-size:clamp(1.45rem,2.6vw,2.3rem);line-height:1.35;letter-spacing:-.02em}
 .profile-copy aside b{font-size:1.05rem}
 .secret-door h2{font-size:1.55rem}
+
+/* 表紙アイコンのキャプションが円の端で切れないよう、下中央に置く */
+.cover-visual.cover-icon figcaption{left:50%;right:auto;bottom:9%;transform:translateX(-50%);white-space:nowrap}
