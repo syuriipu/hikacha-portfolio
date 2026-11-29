@@ -74,7 +74,7 @@ export default function App() {
     const [, section, slug] = route.split('/')
     const detail = section === 'works' ? works.find((item) => item.slug === slug) : section === 'journal' ? journalEntries.find((item) => item.slug === slug && !item.draft) : section === 'lab' ? projects.find((item) => item.slug === slug && item.visibility === 'public') : null
     const title = detail ? `${detail.title} — hikacha. The Creative Atelier` : sectionTitle(route)
-    const description = detail?.description || (route.startsWith('#/contact') ? 'ひかちゃの制作室への問い合わせ窓口。アプリサポート（ゆるすたでぃ・かわいいメモ帳など）や制作活動についてのお問い合わせはメールで受け付けています。' : null) || 'ゲームとアプリと、絵をつくる。ひかちゃの制作室。作品や制作日記、開発中のアイデアを紹介する個人ポートフォリオサイトです。'
+    const description = detail?.description || (route.startsWith('#/contact') ? 'ひかちゃの制作室への問い合わせ窓口。アプリサポート（ゆるすたでぃ・かわいいメモ帳など）や制作活動についてのお問い合わせはメールで受け付けています。' : null) || 'ゲームとアプリと絵をつくっています。ひかちゃの作品や制作日記、作ってる途中のものをまとめた個人ポートフォリオサイトです。'
     document.title = title
     document.querySelector('meta[name="description"]')?.setAttribute('content', description)
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', title)

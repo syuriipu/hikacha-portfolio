@@ -23,11 +23,11 @@ export const apps = [
     image: null,
     icon: 'media/yurustudy-icon.webp', // 横長の画像がないときはアイコンを中央に表示
     gallery: [
-      { src: 'media/apps/yurustudy-home.PNG', alt: '今日の学習目標と記録を表示するホーム画面', label: 'ホーム' },
-      { src: 'media/apps/yurustudy-timer-choices.PNG', alt: 'フリーとポモドーロを選べるタイマー画面', label: 'タイマー選択' },
-      { src: 'media/apps/yurustudy-pomodoro.PNG', alt: '25分のポモドーロタイマー画面', label: 'ポモドーロ' },
-      { src: 'media/apps/yurustudy-records.PNG', alt: '学習時間を振り返る記録画面', label: '学習記録' },
-      { src: 'media/apps/yurustudy-finish.PNG', alt: '今日の勉強をねぎらう完了画面', label: '完了画面' },
+      { src: 'media/apps/yurustudy-home.webp', alt: '今日の学習目標と記録を表示するホーム画面', label: 'ホーム' },
+      { src: 'media/apps/yurustudy-timer-choices.webp', alt: 'フリーとポモドーロを選べるタイマー画面', label: 'タイマー選択' },
+      { src: 'media/apps/yurustudy-pomodoro.webp', alt: '25分のポモドーロタイマー画面', label: 'ポモドーロ' },
+      { src: 'media/apps/yurustudy-records.webp', alt: '学習時間を振り返る記録画面', label: '学習記録' },
+      { src: 'media/apps/yurustudy-finish.webp', alt: '今日の勉強をねぎらう完了画面', label: '完了画面' },
     ],
     lead: 'がんばりすぎない学習管理アプリ。',
     body: 'ポモドーロ／フリーの2種類のタイマーで勉強時間を記録し、今日・今週・月・累計で振り返れます。タスクごとの目標時間やテーマカラー、フレンド機能も。AIを本格的に開発に取り入れた最初の作品です。',
@@ -43,10 +43,10 @@ export const apps = [
     year: '2022 · 中学生',
     image: 'media/memo.webp',
     gallery: [
-      { src: 'media/apps/memo-editor.png', alt: '手書き風フォントで機能を紹介するメモ画面', label: 'メモ画面' },
-      { src: 'media/apps/memo-list.png', alt: '日付ごとのメモが並ぶ一覧画面', label: 'メモ一覧' },
-      { src: 'media/apps/memo-search.png', alt: 'メモを検索している画面', label: '検索' },
-      { src: 'media/apps/memo-themes.png', alt: 'ピンクや黒などのテーマを選ぶ画面', label: '着せ替え' },
+      { src: 'media/apps/memo-editor.webp', alt: '手書き風フォントで機能を紹介するメモ画面', label: 'メモ画面' },
+      { src: 'media/apps/memo-list.webp', alt: '日付ごとのメモが並ぶ一覧画面', label: 'メモ一覧' },
+      { src: 'media/apps/memo-search.webp', alt: 'メモを検索している画面', label: '検索' },
+      { src: 'media/apps/memo-themes.webp', alt: 'ピンクや黒などのテーマを選ぶ画面', label: '着せ替え' },
     ],
     lead: '可愛くてシンプルなメモ帳。',
     body: '自分が欲しい機能を考えながら作った、Flutterで初めてのアプリ。着せ替え・フォント変更・パスワード・フォルダ分けに対応し、リリース後もアンドゥー／リドゥー、検索、バックアップと半年かけて機能を足しました。ミニLTで発表もしました。',
@@ -97,7 +97,7 @@ export const live2d = [
 
 export const illustrations = [
   { src: 'media/autumn.webp', title: '秋の読書', wide: true },
-  { src: 'media/fox.png', title: '縁日' },
+  { src: 'media/fox-ennichi.webp', title: '縁日' },
   { src: 'media/elle.webp', title: 'エル — Campus Festival 2023' },
 ]
 
@@ -116,7 +116,7 @@ export const aboutData = {
   journey: [
     { era: '中学1年生', title: 'おにぎりころころを制作', note: 'はじめてストアに出したゲーム。', href: '#/works/onigiri-korokoro', image: 'media/onigiri.webp' },
     { era: '中学生', title: 'かわいいメモ帳を制作・公開', note: 'Flutterで作ったアプリ。', href: '#/works/kawaii-memo', image: 'media/memo.webp' },
-    { era: '制作アーカイブ', title: 'エルといっしょを制作', note: 'ChatGPT APIとLive2Dを使ったアプリ。', href: '#/lab/elle-and-you', image: 'media/elle-and-you-icon.png' },
+    { era: '制作アーカイブ', title: 'エルといっしょを制作', note: 'ChatGPT APIとLive2Dを使ったアプリ。', href: '#/lab/elle-and-you', image: 'media/elle-and-you-icon.webp' },
     { era: '高校3年生', title: 'ゆるすたでぃを制作', note: 'がんばりすぎない学習管理アプリ。', href: '#/works/yurustudy', image: 'media/yurustudy-icon.webp' },
     { era: '大学入学後', title: '個人開発とゲーム制作を継続', note: 'アプリ、ゲーム、イラストを行き来しながら制作中。' },
     { era: '現在', title: 'アイデアの庭を育て中', note: 'Colony of Heartsと休日予定アプリを制作・企画中。', href: '#/lab', image: 'media/coh-village.webp' },
@@ -251,11 +251,11 @@ export const projects = [
     concept: '公開は終わったけど、思い出として置いてる',
     technologies: ['ChatGPT API', 'Live2D'],
     images: [
-      { src: 'media/elle-and-you-icon.png', alt: 'エルといっしょのアプリアイコン', group: 'app' },
+      { src: 'media/elle-and-you-icon.webp', alt: 'エルといっしょのアプリアイコン', group: 'app' },
       { src: 'media/elle-and-you-banner.png', alt: 'エルといっしょのキャラクタービジュアル', group: 'app' },
       { src: 'media/boy.jpg', alt: 'エルの人間の姿として制作したLive2Dモデル', group: 'character' },
       { src: 'media/elle-live2d.jpg', alt: 'エルの普段の姿として制作したLive2Dモデル', group: 'character' },
-      { src: 'media/elle-animal-concept.png', alt: '当時作る予定だったケモノバージョンのエル（下書き）', caption: '当時作る予定だったケモノバージョンのエル。', group: 'sketch', sketch: true },
+      { src: 'media/elle-animal-concept.webp', alt: '当時作る予定だったケモノバージョンのエル（下書き）', caption: '当時作る予定だったケモノバージョンのエル。', group: 'sketch', sketch: true },
     ],
     milestones: [],
     relatedWorks: ['original-character', 'elle-live2d', 'elle-campus-festival'],
