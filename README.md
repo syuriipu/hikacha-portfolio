@@ -108,7 +108,7 @@ CONTACT・JOURNAL・LAB・ABOUT に載せている絵は、すべて自作のイ
 
 Vite は `base: '/hikacha-portfolio/'` とハッシュルーティングを使っているため、`https://syuriipu.github.io/hikacha-portfolio/` で、作品・記事・LABの詳細ページを再読み込みできます。
 
-OGP画像・canonical・robots.txt・sitemap.xml は上記の公開URLに設定済みです。公開先を変更する場合は `index.html`、`public/robots.txt`、`public/sitemap.xml`、`public/site.webmanifest` を同時に更新してください。サイトマップには HOME と CONTACT（`#/contact`）を載せています。SECRET は通常のナビゲーション・サイトマップには追加せず、ブラウザで開いた時に `noindex,nofollow` を指定します。
+OGP画像（SNSでシェアしたときの画像。`public/media/og-image.jpg`、1200×630）・canonical・robots.txt・sitemap.xml は上記の公開URLに設定済みです。表紙のデザインを大きく変えたときは、OGP画像も撮り直してください。公開先を変更する場合は `index.html`、`public/robots.txt`、`public/sitemap.xml`、`public/site.webmanifest` を同時に更新してください。サイトマップには HOME と CONTACT（`#/contact`）を載せています。SECRET は通常のナビゲーション・サイトマップには追加せず、ブラウザで開いた時に `noindex,nofollow` を指定します。
 
 ## 困ったときの確認順
 
