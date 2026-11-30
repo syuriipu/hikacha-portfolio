@@ -52,3 +52,4 @@
 .article-cover.is-mascot .mascot-cover{aspect-ratio:16/9;border:1px solid var(--line)}
 @media(max-width:800px){.feature-visual .mascot-cover{min-height:280px}}
 @media (prefers-reduced-motion:reduce){.mascot-cover img{transition:none}}
+.mascot-cover img{position:absolute;top:8%;bottom:8%;left:0;right:0;margin:auto}

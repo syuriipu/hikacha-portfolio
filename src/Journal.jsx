@@ -80,7 +80,7 @@ function Blocks({ body }) {
     if (/^```/.test(block)) return <pre key={index}><code>{block.replace(/^```\w*\n?|```$/g, '')}</code></pre>
     if (/^[-*]\s+/.test(block)) return <ul key={index}>{block.split('\n').map((line) => <li key={line}><Inline text={line.replace(/^[-*]\s+/, '')} /></li>)}</ul>
     if (/^---$/.test(block)) return <hr key={index} />
-    if (/^\|.*\|\s*\n\|?\s*:?-{3,}/.test(block)) return <Table key={index} block={block} />
+    if (/^\|.*\|\s*\n\|?\s*:?-{2,}/.test(block)) return <Table key={index} block={block} />
     const image = block.match(/^!\[(.*?)\]\((.*?)\)$/)
     if (image) return <figure key={index} className="article-image"><img src={image[2]} alt={image[1]} loading="lazy" /><figcaption>{image[1]}</figcaption></figure>
     return <p key={index}><Inline text={block} /></p>
