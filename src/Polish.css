@@ -59,3 +59,25 @@
 
 /* 表紙アイコンのキャプションが円の端で切れないよう、下中央に置く */
 .cover-visual.cover-icon figcaption{left:50%;right:auto;bottom:9%;transform:translateX(-50%);white-space:nowrap}
+
+/* LAB 詳細：タイトルが右上の植木鉢カードに重ならないように */
+.project-article h1{font-size:clamp(2.6rem,6vw,5.6rem);line-height:.95;overflow-wrap:anywhere}
+@media(min-width:801px){.project-article>header{max-width:none;padding-right:clamp(170px,22vw,280px)}}
+
+/* LAB 詳細：開発進捗 */
+.project-progress h2{display:flex;gap:12px;align-items:baseline}
+.project-progress h2 time{color:var(--muted);letter-spacing:.06em}
+.project-progress h3{margin:0 0 22px;font:600 clamp(1.3rem,2.4vw,1.7rem)/1.4 'Noto Serif JP',serif}
+.progress-block{margin:0 0 26px;padding-left:16px;border-left:2px solid color-mix(in srgb,var(--project-accent,var(--sage)) 60%,transparent)}
+.progress-block h4{margin:0 0 8px;color:var(--deep);font:600 1rem/1.5 'Noto Serif JP',serif}
+.progress-block p{margin:0 0 8px;font:.97rem/1.95 'Noto Serif JP',serif}
+.progress-block ul{margin:0;padding-left:1.2em;font:.97rem/1.9 'Noto Serif JP',serif}
+.progress-closing{display:grid;gap:2px;margin:30px 0 0;padding:18px 20px;background:color-mix(in srgb,var(--project-accent,var(--sage)) 14%,var(--paper));border:1px solid var(--line);font:500 1rem/1.8 'Noto Serif JP',serif}
+.progress-closing span:first-child{font-weight:700}
+
+/* LAB 詳細：アプリの画面（縦長）と研究用Lab（横長） */
+.material-note{margin:-6px 0 14px;color:var(--muted);font-size:.82rem}
+.material-screens .material-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.material-screens .material-grid img{height:auto;aspect-ratio:9/20;object-fit:cover;object-position:top}
+.material-research .material-grid img{height:auto;aspect-ratio:16/11.5;object-fit:cover;object-position:top left}
+@media(max-width:800px){.material-screens .material-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
