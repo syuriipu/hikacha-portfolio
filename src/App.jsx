@@ -66,7 +66,23 @@ export default function App() {
   const homeHoliday = projects.find((project) => project.slug === 'holiday-planner')
   const [route, setRoute] = useState(() => window.location.hash)
   useEffect(() => {
-    const updateRoute = () => setRoute(window.location.hash)
+    // ページを切り替えたら一番上から表示する（1ページ構成なので、そのままだと前のページのスクロール位置が残る）
+    const isHome = (hash) => !hash.startsWith('#/')
+    let previous = window.location.hash
+    const updateRoute = () => {
+      const next = window.location.hash
+      const from = previous
+      previous = next
+      setRoute(next)
+      if (next.startsWith('#/') || next === '' || next === '#' || next === '#top') {
+        const toTop = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+        toTop()
+        requestAnimationFrame(() => requestAnimationFrame(toTop))
+      } else if (!isHome(from)) {
+        // 別のページから HOME の見出し（#works など）へ来たときは、描画後にその場所へ
+        requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(next.slice(1))?.scrollIntoView()))
+      }
+    }
     window.addEventListener('hashchange', updateRoute)
     return () => window.removeEventListener('hashchange', updateRoute)
   }, [])
