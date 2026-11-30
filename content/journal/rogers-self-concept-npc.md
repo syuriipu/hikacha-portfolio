@@ -4,7 +4,7 @@ slug: rogers-self-concept-npc
 description: 臨床心理学概論でロジャーズの理論を習って、NPCの作り方を考えた。
 date: 2026-11-27
 category: 技術・学び
-tags: [心理学, ゲーム開発, AI, NPC, 人格形成, インスピレーション]
+tags: [インスピレーション, 大学の授業, 心理学, Colony of Hearts, NPC, AI]
 cover:
 featured: false
 draft: false

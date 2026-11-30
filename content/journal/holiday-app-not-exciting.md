@@ -4,7 +4,7 @@ slug: holiday-app-not-exciting
 description: 休日アプリを作ったのに全然ワクワクしなかったので、何がダメだったのか調べてみた。
 date: 2026-11-30
 category: 開発
-tags: [個人開発, アプリ開発, 休日アプリ, AI活用, 感性工学]
+tags: [開発記録, 休日アプリ, 大学の授業, 感性工学, AI]
 cover:
 featured: false
 draft: false

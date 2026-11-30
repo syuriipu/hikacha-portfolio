@@ -4,7 +4,7 @@ slug: portfolio-studio
 description: 自分だけのポートフォリオサイトを、AIと一緒に作った話。
 date: 2026-11-24
 category: 制作日記
-tags: [Webデザイン, AI活用, 個人開発]
+tags: [開発記録, Webデザイン, AI]
 cover: media/journal/portfolio-home-2026.jpg
 featured: true
 draft: false

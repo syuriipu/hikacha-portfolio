@@ -4,7 +4,7 @@ slug: replicant-in-unity
 description: 哲学概論の「機械は心をもちうるか」の授業から、Colony of Heartsのことを考えた。
 date: 2026-11-26
 category: 技術・学び
-tags: [大学での学び, ゲーム開発, AI, Colony of Hearts]
+tags: [インスピレーション, 大学の授業, 哲学, Colony of Hearts, NPC, AI]
 cover:
 featured: false
 draft: false
