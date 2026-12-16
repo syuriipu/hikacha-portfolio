@@ -18,6 +18,28 @@ export const profile = {
 
 export const apps = [
   {
+    title: 'ば・く・れ・つ♡英単語',
+    year: '2026 · 大学1年生で制作',
+    image: 'media/bakuretsu-cover.webp',
+    fit: 'contain', // 横長のロゴ画像なので、切り抜かずに全体を表示
+    artBg: '#fff4df',
+    gallery: [
+      { src: 'media/apps/bakuretsu-home.webp', alt: '単語帳を選んで出撃するホーム画面', label: 'ホーム' },
+      { src: 'media/apps/bakuretsu-smack.webp', alt: '覚えている単語をスワイプしてGを叩く攻撃演出', label: '攻撃！' },
+      { src: 'media/apps/bakuretsu-beam.webp', alt: 'コンボで発動する極太ビームの演出', label: 'フィニッシュ' },
+      { src: 'media/apps/bakuretsu-spell.webp', alt: '単語が魔法陣になって発動する演出', label: '魔法陣' },
+      { src: 'media/apps/bakuretsu-boss.webp', alt: 'ボスGの接近を知らせるWARNING演出', label: 'ボス戦' },
+      { src: 'media/apps/bakuretsu-result.webp', alt: '駆除数と解除した実績が並ぶ駆除報告書', label: '駆除報告書' },
+    ],
+    lead: '英単語をスワイプして、Gをぶっ飛ばす爽快単語帳。',
+    body: '勉強にゲームを付け足すのではなく、勉強という行為そのものを楽しくしたくて作った単語帳。覚えている単語をスワイプするたびにGへ攻撃が飛び、コンボをつなぐと派手なフィニッシュが出ます。やる気がない日は、たった5語で世界を救えます。大学のハッカソンに出した作品で、最優秀賞をもらいました！',
+    tags: ['Flutter', 'Flutter Web', 'ゲーム', 'ハッカソン'],
+    stat: 'ハッカソン 最優秀賞',
+    links: [
+      { label: 'Webで遊ぶ', url: 'https://syuriipu.github.io/bakuretsu-eitango/' },
+    ],
+  },
+  {
     title: 'ゆるすたでぃ',
     year: '2026 · 高校3年生で制作',
     image: null,
@@ -119,6 +141,7 @@ export const aboutData = {
     { era: '制作アーカイブ', title: 'エルといっしょを制作', note: 'ChatGPT APIとLive2Dを使ったアプリ。', href: '#/lab/elle-and-you', image: 'media/elle-and-you-icon.webp' },
     { era: '高校3年生', title: 'ゆるすたでぃを制作', note: 'がんばりすぎない学習管理アプリ。', href: '#/works/yurustudy', image: 'media/yurustudy-icon.webp' },
     { era: '大学入学後', title: '個人開発とゲーム制作を継続', note: 'アプリ、ゲーム、イラストを行き来しながら制作中。' },
+    { era: '大学1年生', title: 'ば・く・れ・つ♡英単語を制作', note: 'ハッカソンで最優秀賞をもらいました。', href: '#/works/bakuretsu-eitango', image: 'media/bakuretsu-cover.webp' },
     { era: '現在', title: 'アイデアの庭を育て中', note: 'Colony of Heartsと休日予定アプリを制作・企画中。', href: '#/lab', image: 'media/coh-village.webp' },
   ],
   toolbox: [
@@ -135,12 +158,12 @@ export const aboutData = {
 export const works = [
   ...apps.map((app, index) => ({
     ...app,
-    slug: ['yurustudy', 'kawaii-memo', 'onigiri-korokoro'][index],
-    category: index === 2 ? 'GAME' : 'APP',
-    yearNumber: [2026, 2022, 2021][index],
+    slug: ['bakuretsu-eitango', 'yurustudy', 'kawaii-memo', 'onigiri-korokoro'][index],
+    category: index === 0 || index === 3 ? 'GAME' : 'APP',
+    yearNumber: [2026, 2026, 2022, 2021][index],
     status: '公開済み',
-    accent: ['#9aaf9b', '#d6a6b6', '#d8b66f'][index],
-    wash: ['#e4ece0', '#f3e5e9', '#f4edd8'][index],
+    accent: ['#8e7bc4', '#9aaf9b', '#d6a6b6', '#d8b66f'][index],
+    wash: ['#ece7f6', '#e4ece0', '#f3e5e9', '#f4edd8'][index],
     order: index,
   })),
   ...live2d.map((model, index) => ({

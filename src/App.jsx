@@ -55,7 +55,7 @@ function WorkCard({ app, featured = false }) {
       </div> : <img src={image} alt={alt} loading="lazy" />}
       <span className="work-year">{app.year}</span>
     </div>
-    <div className="work-copy"><p className="card-kicker">APP / GAME</p><p className="project-status project-status-published"><i aria-hidden="true" />公開済み</p><h3>{app.title}</h3><p>{app.lead}</p><ul className="tag-list" aria-label={`${app.title}の技術`}>{app.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul><div className="card-links">{app.links.slice(0, 2).map((link) => <a key={link.label} href={link.url} target="_blank" rel="noreferrer">{link.label}<span aria-hidden="true">↗</span></a>)}</div></div>
+    <div className="work-copy"><p className="card-kicker">APP / GAME</p><p className="project-status project-status-published"><i aria-hidden="true" />公開済み</p><h3>{app.title}</h3><p>{app.lead}</p>{app.stat && <p className="card-stat">{app.stat}</p>}<ul className="tag-list" aria-label={`${app.title}の技術`}>{app.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul><div className="card-links">{app.links.slice(0, 2).map((link) => <a key={link.label} href={link.url} target="_blank" rel="noreferrer">{link.label}<span aria-hidden="true">↗</span></a>)}</div></div>
   </article>
 }
 

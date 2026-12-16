@@ -81,3 +81,10 @@
 .material-screens .material-grid img{height:auto;aspect-ratio:9/20;object-fit:cover;object-position:top}
 .material-research .material-grid img{height:auto;aspect-ratio:16/11.5;object-fit:cover;object-position:top left}
 @media(max-width:800px){.material-screens .material-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* WORKS on HOME: featured card + 3 cards in a row */
+.work-copy>p.card-stat{margin:12px 0 0;display:inline-block;padding:3px 8px;border:1px solid var(--line);color:var(--deep);font:11px var(--mono);letter-spacing:.05em}
+@media(min-width:801px){.works-layout{grid-template-columns:repeat(3,minmax(0,1fr))}.work-position-1{grid-column:1/-1;width:min(100%,960px)}.work-position-2{margin-top:clamp(6px,4vw,48px)}.work-position-3{margin-top:0}.work-position-4{margin-top:clamp(18px,6vw,80px)}}
+@media(max-width:800px){.work-position-4{grid-column:auto;margin:0;width:auto}}
+.work-art.fit-contain img{object-fit:contain}
+.detail-head h1.is-long{font-size:clamp(2.4rem,5.2vw,4.9rem);line-height:1;margin-bottom:18px}
