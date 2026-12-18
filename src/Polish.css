@@ -96,3 +96,4 @@
 .detail-slide img{display:block;width:100%;height:auto}
 .detail-slide button span{display:block;padding:7px 10px;text-align:left;color:var(--muted);font:11px var(--mono)}
 .detail-slide .text-link{display:inline-block;margin-top:12px}
+.article-image img{max-height:min(80vh,760px);object-fit:contain}
