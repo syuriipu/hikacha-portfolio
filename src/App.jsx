@@ -109,7 +109,7 @@ export default function App() {
   if (route.startsWith('#/contact')) return <SeasonShell><Contact /></SeasonShell>
   return <SeasonShell>
     <a className="skip-link" href="#main">本文へ移動</a>
-    <header className="site-header"><a href="#top" className="wordmark" aria-label="hikacha. ホーム">hikacha<span>.</span></a><p className="header-edition">THE CREATIVE ATELIER<br />{magazine.volume} / {magazine.year}</p><nav aria-label="メインナビゲーション">{menu.map(([label, href]) => <a href={href} key={label}>{label}</a>)}</nav></header>
+    <header className="site-header"><a href="#top" className="wordmark" aria-label="hikacha. ホーム">hikacha<span>.</span></a><p className="header-edition">THE CREATIVE ATELIER<br />{magazine.volume} / {magazine.year}</p><nav aria-label="メインナビゲーション"><a className="is-current" href="#top" aria-current="page">HOME</a>{menu.map(([label, href]) => <a href={href} key={label}>{label}</a>)}</nav></header>
     <main id="main">
       <section id="top" className="cover" aria-labelledby="cover-title"><div className="cover-meta cover-meta-left"><span>PORTFOLIO</span><span>SINCE 2021</span></div><div className="cover-title-wrap"><p className="cover-intro">GAMES / APPS / ILLUSTRATION / LIVE2D</p><h1 id="cover-title"><span>hikacha.</span><em>The Creative<br />Atelier</em></h1><p className="cover-caption">ゲームとアプリと絵をつくっています。</p><SeasonEdition className="cover-season" /></div><figure className="cover-visual cover-icon"><img src={magazine.coverImage} alt="ひかちゃのアトリエアイコン" /><figcaption>{magazine.coverCaption}</figcaption></figure><div className="cover-meta cover-meta-right"></div><a className="scroll-note" href="#works">SCROLL <i aria-hidden="true">↓</i></a></section>
 
