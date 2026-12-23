@@ -97,3 +97,9 @@
 .detail-slide button span{display:block;padding:7px 10px;text-align:left;color:var(--muted);font:11px var(--mono)}
 .detail-slide .text-link{display:inline-block;margin-top:12px}
 .article-image img{max-height:min(80vh,760px);object-fit:contain}
+
+/* SCROLL: frame ends above it, so the button sits outside the PORTFOLIO frame */
+.cover{padding-bottom:16px}
+.cover:before{bottom:62px}
+.scroll-note{margin-top:30px}
+@media(max-width:800px){.cover-meta-right{grid-row:4}.scroll-note{grid-row:5}}
