@@ -59,6 +59,7 @@ export const apps = [
     links: [
       { label: 'App Store', url: 'https://apps.apple.com/jp/app/%E3%82%86%E3%82%8B%E3%81%99%E3%81%9F%E3%81%A7%E3%81%83/id6757830259' },
       { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.funeasysoft.yurusutadhi' },
+      { label: '公式サイト・サポート', url: 'https://syuriipu.github.io/hikatya-apps/yurustudy/' },
       { label: 'プライバシーポリシー', url: 'https://syuriipu.github.io/yurustudy-privacy-policy/' },
     ],
   },
